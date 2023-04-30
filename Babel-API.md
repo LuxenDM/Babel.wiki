@@ -10,6 +10,8 @@ Creates a new shelf and initializes books based on the supported_languages table
 > 
 > you should store your shelf_key in your mod locally, as it is necessary for fetching lines from your supported languages or adding new books to your shelf. The shelf key is an LME generate_key string. If the shelf failed to create, false is returned instead.
 
+***
+
 * babel.add_new_lang(string shelf_id, string language_path, string language_code) -> boolean success
 
 Adds a new book to an existing shelf
@@ -20,6 +22,8 @@ Adds a new book to an existing shelf
 > language_code is the single language to add. Unlike babel.register(), you cannot add languages in series without calling add_new_lang multiple times. You shouldn't NEED to do this, anyways.
 > 
 > success is true if the operation completed successfully, false if otherwise (did you format things correctly? Does the file exist?)
+
+***
 
 * babel.fetch(string shelf_id, number line_id, string default_value) -> string output
 
@@ -33,9 +37,13 @@ Requests a string from the book corresponding to the user's preferred language.
 > output is the string returned from the cache, INI file, or the default_value, depending on the result.
 _If the requested line is found and isn't cached, it will be when this is run._
 
+***
+
 * babel.get_user_lang() -> string current_language
 
 Retrieves the user's currently selected language preference
+
+***
 
 * babel.register_custom_lang(string folder_path, string language_code)
 
@@ -44,6 +52,8 @@ Adds a new language to Babel's configuration menu.
 > 
 > language_code should be formatted as explained in babel.register() as well
 _This can be thought of as Babel's own function for adding new books to its own shelf. The books on its shelf determine what language a user can select in the Babel configuration menu._
+
+***
 
 Babel also supports the usual CCD1 API calls:
 * babel.CCD1 = true, Standard CCD1 support flag
