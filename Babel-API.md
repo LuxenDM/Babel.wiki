@@ -1,4 +1,5 @@
 * babel.register(string language_path, table supported_languages) -> string shelf_key
+
 Creates a new shelf and initializes books based on the supported_languages table. 
 > language_path should be a folder path where all of your mod's INI files are located, for example: `plugins/Babel/lang/`
 > Do not forget to add a / to the end of the language_path string like shown above!
@@ -10,6 +11,7 @@ Creates a new shelf and initializes books based on the supported_languages table
 > you should store your shelf_key in your mod locally, as it is necessary for fetching lines from your supported languages or adding new books to your shelf. The shelf key is an LME generate_key string. If the shelf failed to create, false is returned instead.
 
 * babel.add_new_lang(string shelf_id, string language_path, string language_code) -> boolean success
+
 Adds a new book to an existing shelf
 > shelf_id corresponds to the shelf created with babel.register()
 > 
@@ -20,6 +22,7 @@ Adds a new book to an existing shelf
 > success is true if the operation completed successfully, false if otherwise (did you format things correctly? Does the file exist?)
 
 * babel.fetch(string shelf_id, number line_id, string default_value) -> string output
+
 Requests a string from the book corresponding to the user's preferred language.
 > shelf_id corresponds to the shelf created in babel.register
 > 
@@ -31,9 +34,11 @@ Requests a string from the book corresponding to the user's preferred language.
 _If the requested line is found and isn't cached, it will be when this is run._
 
 * babel.get_user_lang() -> string current_language
+
 Retrieves the user's currently selected language preference
 
 * babel.register_custom_lang(string folder_path, string language_code)
+
 Adds a new language to Babel's configuration menu.
 > folder_path should be formatted as explained in babel.register()
 > 
