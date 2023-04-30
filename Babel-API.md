@@ -41,10 +41,10 @@ Adds a new language to Babel's configuration menu.
 _This can be thought of as Babel's own function for adding new books to its own shelf. The books on its shelf determine what language a user can select in the Babel configuration menu._
 
 Babel also supports the usual CCD1 API calls:
-babel.CCD1 = true, Standard CCD1 support flag
-babel.open() -> Opens Babel's configuration menu
-babel.config() -> Opens Babel's configuration menu
-babel.smart_config = {}, Standard CCD1 configuration system
-babel.description = "", Standard CCD1 description string
-babel.manifest = {}, Standard CCD1 file manifest
-babel.commands = {}, Standard CCD1 list of registered commands
+* babel.CCD1 = true, Standard CCD1 support flag
+* babel.open() -> Opens Babel's configuration menu
+* babel.config() -> Opens Babel's configuration menu
+* babel.smart_config = {}, Standard CCD1 configuration system
+* babel.description = "", Standard CCD1 description string
+* babel.manifest = {}, Standard CCD1 file manifest
+* babel.commands = {}, Standard CCD1 list of registered commands
