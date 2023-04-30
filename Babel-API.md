@@ -35,6 +35,7 @@ Requests a string from the book corresponding to the user's preferred language.
 > default_value is the string to return if the book corresponding to the user's language doesn't exist
 > 
 > output is the string returned from the cache, INI file, or the default_value, depending on the result.
+
 _If the requested line is found and isn't cached, it will be when this is run._
 
 ***
@@ -51,6 +52,7 @@ Adds a new language to Babel's configuration menu.
 > folder_path should be formatted as explained in babel.register()
 > 
 > language_code should be formatted as explained in babel.register() as well
+
 _This can be thought of as Babel's own function for adding new books to its own shelf. The books on its shelf determine what language a user can select in the Babel configuration menu._
 
 ***
