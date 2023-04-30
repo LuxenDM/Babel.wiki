@@ -23,7 +23,6 @@ For example, here's the function as provided by the hitmarker config plugin:
 	if lib.is_ready("babel", "0") then
 		babel = lib.get_class("babel", "0")
 		ref_key = babel.register('plugins/hmconfig/', {'en', 'es', 'fr', 'pt'})
-		
 		bstr = function(id, def_val)
 			return babel.fetch(ref_key, id, def_val)
 		end
