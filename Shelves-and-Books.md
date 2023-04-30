@@ -13,10 +13,15 @@ Mods can use the babel.register() function to create a shelf and load a series o
 Babel itself comes with four books used in its own configuration menu, and are the languages selectable in said configuration menu. Books are in the INI file format; Their styling is described below.
 
 > [babel]
+> 
 > 0=Long Language Name
+> 
 > 1=String 1
+> 
 > 2=String 2
+> 
 > 3=String 3
+> 
 > ...
 
 Line zero should always be the language of the book itself. This isn't referenced or checked by Babel; instead, it is meant to be a reference to any end-user checking the file.
