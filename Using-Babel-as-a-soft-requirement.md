@@ -2,9 +2,9 @@ Babel doesn't need to be a hard requirement to use in your mod. A good example o
 
 First, create a "dummy" function and some variables for Babel and to store a shelf key later:
 
-`local babel, shelf
+`local babel, shelf`
 
-local function bstr(id, val)
+`local function bstr(id, val)
     return val
 end`
 
