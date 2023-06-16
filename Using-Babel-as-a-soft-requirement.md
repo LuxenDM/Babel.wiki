@@ -20,15 +20,24 @@ Then, create a function to run once Babel has been initialized, and have it
 
 For example, here's the function as provided by the hitmarker config plugin:
 
-`local function babel_func()
-	if lib.is_ready("babel", "0") then
-		babel = lib.get_class("babel", "0")
-		ref_key = babel.register('plugins/hmconfig/', {'en', 'es', 'fr', 'pt'})
-		bstr = function(id, def_val)
-			return babel.fetch(ref_key, id, def_val)
-		end
-	end
-end`
+`local function babel_func()`
+
+`	if lib.is_ready("babel", "0") then`
+
+`		babel = lib.get_class("babel", "0")`
+
+`		ref_key = babel.register('plugins/hmconfig/', {'en', 'es', 'fr', 'pt'})`
+
+`		bstr = function(id, def_val)`
+
+`			return babel.fetch(ref_key, id, def_val)`
+
+`		end`
+
+`	end`
+
+`end`
+
 
 Finally, create Babel as a soft dependency using the require() function from your LME:
 
